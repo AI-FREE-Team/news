@@ -1,5 +1,68 @@
 [
   {
+    "title": "蓋茲致信美國國會：掌控AI風險為全球最急迫任務",
+    "url": "https://news.cnyes.com/news/id/6680610",
+    "source": "鉅亨網",
+    "published_at": "2026-12-04 19:40:05+08:00",
+    "summary": "蓋茲公開信籲國會把AI監管與風險控管列最優先，盼新國會前100天推治理法案 他警告AI很快將在多數任務超越人類，呼籲放緩發展以降低潛在問題 提案含...",
+    "scraped_at": "2026-12-04T20:59:41+08:00",
+    "canonical_url": "https://news.cnyes.com/news/id/6680610"
+  },
+  {
+    "title": "抵禦中國AI競爭 歐央行官員：歐洲應大幅重配資源",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=1055643",
+    "source": "Rti 中央廣播電臺",
+    "published_at": "2026-12-04 18:54:29+08:00",
+    "summary": "[Rti央廣新聞] 歐洲中央銀行(ECB)今天(4日)發布的一篇部落格文章指出，在人工智慧(AI)競賽中，歐洲需要「大幅」重新配...",
+    "scraped_at": "2026-12-04T20:59:41+08:00",
+    "canonical_url": "https://www.rti.org.tw/news"
+  },
+  {
+    "title": "Mercedes-Benz與Meta宣布策略合作，將AI眼鏡帶入車內體驗 | CarStuff人車事",
+    "url": "https://today.line.me/tw/v3/article/rmY8NWe",
+    "source": "LINE TODAY",
+    "published_at": "2026-12-04 18:21:25+08:00",
+    "summary": "Written by: Bear. 車子是共用空間，駕駛員不一定希望電話內容從每個揚聲器傳出。Mercedes-Benz與Meta宣布一項策略合作，將AI眼鏡體驗整合...",
+    "scraped_at": "2026-12-04T20:59:41+08:00",
+    "canonical_url": "https://today.line.me/tw/v3/article/rmY8NWe"
+  },
+  {
+    "title": "聯邦快遞調：台灣中小企業看好AI等 重視可靠的跨境配送服務",
+    "url": "https://finance.ettoday.net/news/3283625",
+    "source": "ETtoday財經雲",
+    "published_at": "2026-12-04 17:56:00+08:00",
+    "summary": "聯邦快遞(FedEx)委託進行的最新研究顯示，53%的台灣受訪中小企業預期2026年年終節慶旺季業務表現將優於去年，其中成長商機AI與資料中心基礎建設(91%)...",
+    "scraped_at": "2026-12-04T20:59:41+08:00",
+    "canonical_url": "https://finance.ettoday.net/news/3283625"
+  },
+  {
+    "title": "Google 宣布 Gemini 4 Neon 全球推送進搜尋 AI Mode，取代 Argon 成為 AI Pro 新主力",
+    "url": "https://www.kocpc.com.tw/archives/705894",
+    "source": "電腦王阿達",
+    "published_at": "2026-12-04 17:25:11+08:00",
+    "summary": "Google 於12 月4 日宣布，Gemini 4 Neon 模型開始在全球推送進Google 搜尋（Search）的AI Mode（AI 搜尋模式），開放給Google AI Pro 與Google AI...",
+    "scraped_at": "2026-12-04T20:59:41+08:00",
+    "canonical_url": "https://www.kocpc.com.tw/archives/705894"
+  },
+  {
+    "title": "AI Labs揭「藍色天空」傳播手法 9成貼文在選前3日爆發",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5663192",
+    "source": "自由財經",
+    "published_at": "2026-12-04 17:03:13+08:00",
+    "summary": "記者歐宇祥／台北報導〕今年九合一選舉的選前最後階段，網路上出現匿名帳號「藍色天空1010」的抹黃爆料。今日AI研發機構台灣人工智慧實驗室（Taiwan...",
+    "scraped_at": "2026-12-04T20:59:41+08:00",
+    "canonical_url": "https://ec.ltn.com.tw/article/breakingnews/5663192"
+  },
+  {
+    "title": "AI改寫經濟結構 今年民間消費占GDP比重估跌破4成",
+    "url": "https://www.cna.com.tw/news/afe/202612040078.aspx",
+    "source": "中央社 CNA",
+    "published_at": "2026-12-04 11:35:00+08:00",
+    "summary": "根據主計總處最新經濟預測，在人工智慧（AI）熱潮帶動下，今年經濟成長率衝上13.28%，為近半世紀新高，明年也有6.51%，然而，經濟結構出現明顯轉變，...",
+    "scraped_at": "2026-12-04T20:59:41+08:00",
+    "canonical_url": "https://www.cna.com.tw/news/afe/202612040078.aspx"
+  },
+  {
     "title": "研揚科技發表首款 Jetson Thor 工業電腦 AI 效能飆升 7.5 倍搶攻高階機器人",
     "url": "https://tw.stock.yahoo.com/news/%E7%A0%94%E6%8F%9A%E7%A7%91%E6%8A%80%E7%99%BC%E8%A1%A8%E9%A6%96%E6%AC%BE-jetson-thor-%E5%B7%A5%E6%A5%AD%E9%9B%BB%E8%85%A6-ai-232933146.html",
     "source": "Yahoo股市",
